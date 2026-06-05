@@ -25,10 +25,13 @@ nav a {
     color: #d4af37;
     text-decoration: none;
     font-weight: bold;
+    letter-spacing: 2px;
+    margin-left: 40px;
 }
 .logo {
     width: 70px;
-    height: auto;
+    height: 40px;
+    display: inline-block;
 }
 
 
@@ -57,7 +60,8 @@ h2 {
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
     align-items: start;
-    padding: 4rem;
+    padding: 6rem 4rem;
+        min-height: 70vh;
 }
 
 .hero-image img {
@@ -66,9 +70,10 @@ h2 {
 }
 
 .hero-text h1 {
-    font-size: 3rem;
+    font-size: 4rem;
 }
 
 .hero-text p {
-    line-height: 1.6;
+    line-height: 1.8;
+    font-size: 1.1rem;
 }
