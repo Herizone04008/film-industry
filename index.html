@@ -4,53 +4,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Film Pulse</title>
+    <title>Film Industry</title>
     <link rel="stylesheet" href="stylesheets/style.css">
+
+    <style>
+        .title {
+            font-size: 48px;
+            span {
+                color: #d4af37;
+            }
+        }
+        .featured-title {
+            font-size: 34px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .featured-topics {
+            padding: 80px;
+            line-height: 30px;
+        }
+    </style>
 </head>
 
 <body>
     <header>
         <nav>
-            <img src="images/" alt="Film Industry Logo">
+            <div class="logo">
+                <img src="images/logo 2.png" alt="Film Industry Logo">
+            </div>
             <ul>
                 <li><a href="index.html"> Home </a></li>
-                <li><a href=".html"> How It's Made </a></li>
-                <li><a href=".html"> Film Technology </a></li>
+                <li><a href="movies.html"> How It's Made </a></li>
+                <li><a href="film-technology.html"> Film Technology </a></li>
             </ul>
         </nav>
     </header>
     <section class="hero">
         <div class="hero-text">
             <h1>
-                DISCOVER THE WORLD BEHIND THE SCREEN
+                DISCOVER THE WORLD <span>BEHIND THE SCREEN</span>
             </h1>
             <p>
                 Explore how movies are made, and the people who create them,
                 the technology they use, and the magic that brings stories to life.
             </p>
+            <a href="movies.html" class="hero-btn"> Explore Now </a>
         </div>
         <div class="hero-image">
             <img src="images/Behind the screen.png" alt="A movie set with cameras, 
             lights, and crew members working together to create a scene.">
         </div>
     </section>
-    <section class="hero">
-        <div class="hero-text">
-            <h2>WELCOME TO INSIDE THE FILM INDUSTRY</h2>
+    <section class="welcome">
+        <div class="welcome-content">
+            <h2 class="title">WELCOME TO <span>INSIDE THE FILM INDUSTRY</span></h2>
             <p>
                 This website is your guide to understanding the film industry.
                 From the first idea to the final scene, movies are made by
                 passionate people using creativity, teamwork, and technology.
+                Let's explore the journey together!
             </p>
         </div>
         <div class="hero-image">
-            <img src="images/Chairforthedirector.png" 
-            alt="A director's chair with a megaphone, symbolizing the role of a 
+            <img src="images/Chairforthedirector.png" alt="A director's chair with a megaphone, symbolizing the role of a 
             film director in guiding the creative process of making a movie.">
         </div>
     </section>
-    <section>
-        <h2>FEATURED TOPICS</h2>
+    <section class="featured-topics">
+
+        <h2 class="featured-title">FEATURED TOPICS</h2>
+
+        <div class="topics-grid">
+
+            <article class="topic-card">
+
+                <img src="images/Topic1.webp" alt="Movie camera">
+
+                <h3>HOW MOVIES ARE MADE</h3>
+
+                <p>
+                    Learn the steps of filmmaking from start to finish.
+                </p>
+                <a href="movies.html" class="topic-btn"> Explore Now </a>
+
+            </article>
+
+            <article class="topic-card">
+
+                <img src="images/Topic2.png" alt="Film careers">
+
+                <h3>CAREERS IN FILM</h3>
+
+                <p>
+                    Discover the many jobs and roles that bring movies to life.
+                </p>
+            <a href="careers-in-film.html" class="topic-btn"> Explore Now </a>
+            </article>
+
+            <article class="topic-card">
+
+                <img src="images/Topic3.webp" alt="Film technology">
+
+                <h3>FILM TECHNOLOGY</h3>
+
+                <p>
+                    Explore cameras, editing, CGI, and visual effects and technology in modern filmmaking.
+                </p>
+                <a href="film-technology.html" class="topic-btn"> Explore Now </a>
+
+            </article>
+
+            <article class="topic-card">
+
+                <img src="images/Topic4.jpg" alt="Behind the scenes">
+
+                <h3>BEHIND THE SCENES</h3>
+
+                <p>
+                    See how movie crews work together to create films and see the magic that happens behind the scenes.
+                </p>
+                <a href="behind-the-scenes.html" class="topic-btn"> Explore Now </a>
+
+            </article>
+
+        </div>
+
     </section>
 </body>
 
