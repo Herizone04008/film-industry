@@ -10,28 +10,36 @@
     <style>
         .title {
             font-size: 48px;
+
             span {
                 color: #d4af37;
             }
         }
+
         .featured-title {
             font-size: 34px;
             margin-bottom: 40px;
             text-align: center;
         }
+
         .featured-topics {
             padding: 80px;
             line-height: 30px;
+            color: #d4af37;
+        }
+
+        .featured-topics hr {
+            width: 70%;
+            color: #d4af37;
         }
     </style>
 </head>
 
 <body>
     <header>
-        <nav>
-            <div class="logo">
-                <img src="images/logo 2.png" alt="Film Industry Logo">
-            </div>
+        <nav class="navbar">
+            <img id="logo" src="images/loogo 3.png" alt="Film Industry Logo">
+
             <ul>
                 <li><a href="index.html"> Home </a></li>
                 <li><a href="movies.html"> How It's Made </a></li>
@@ -39,7 +47,7 @@
             </ul>
         </nav>
     </header>
-    <section class="hero">
+    <section class="hero" id="discover">
         <div class="hero-text">
             <h1>
                 DISCOVER THE WORLD <span>BEHIND THE SCREEN</span>
@@ -70,7 +78,9 @@
             film director in guiding the creative process of making a movie.">
         </div>
     </section>
+
     <section class="featured-topics">
+        <hr>
 
         <h2 class="featured-title">FEATURED TOPICS</h2>
 
@@ -98,7 +108,7 @@
                 <p>
                     Discover the many jobs and roles that bring movies to life.
                 </p>
-            <a href="careers-in-film.html" class="topic-btn"> Explore Now </a>
+                <a href="careers-in-film.html" class="topic-btn"> Explore Now </a>
             </article>
 
             <article class="topic-card">
